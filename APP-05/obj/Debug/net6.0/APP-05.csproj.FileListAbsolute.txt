@@ -1,0 +1,59 @@
+D:\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\appsettings.Development.json
+D:\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\appsettings.json
+D:\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\APP-05.staticwebassets.runtime.json
+D:\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\APP-05.exe
+D:\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\APP-05.deps.json
+D:\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\APP-05.runtimeconfig.json
+D:\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\APP-05.dll
+D:\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\APP-05.pdb
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.csproj.AssemblyReference.cache
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.GeneratedMSBuildEditorConfig.editorconfig
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.AssemblyInfoInputs.cache
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.AssemblyInfo.cs
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.csproj.CoreCompileInputs.cache
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.MvcApplicationPartsAssemblyInfo.cache
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.RazorAssemblyInfo.cache
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.RazorAssemblyInfo.cs
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\staticwebassets.build.json
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\staticwebassets.development.json
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\scopedcss\bundle\APP-05.styles.css
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\scopedcss\projectbundle\APP-05.bundle.scp.css
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.dll
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\refint\APP-05.dll
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.pdb
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.genruntimeconfig.cache
+D:\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\ref\APP-05.dll
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\appsettings.Development.json
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\appsettings.json
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\APP-05.staticwebassets.runtime.json
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\APP-05.staticwebassets.endpoints.json
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\APP-05.exe
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\APP-05.deps.json
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\APP-05.runtimeconfig.json
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\APP-05.dll
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\bin\Debug\net6.0\APP-05.pdb
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\rpswa.dswa.cache.json
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.GeneratedMSBuildEditorConfig.editorconfig
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.AssemblyInfoInputs.cache
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.AssemblyInfo.cs
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.csproj.CoreCompileInputs.cache
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.MvcApplicationPartsAssemblyInfo.cache
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.RazorAssemblyInfo.cache
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.RazorAssemblyInfo.cs
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\rjimswa.dswa.cache.json
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\scopedcss\bundle\APP-05.styles.css
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\scopedcss\projectbundle\APP-05.bundle.scp.css
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\staticwebassets.build.json
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\staticwebassets.build.json.cache
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\staticwebassets.development.json
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.dll
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\refint\APP-05.dll
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.pdb
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\APP-05.genruntimeconfig.cache
+E:\AB Projects Folder\Pro Projects\APP-05\APP-05\obj\Debug\net6.0\ref\APP-05.dll
